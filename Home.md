@@ -4,11 +4,17 @@ Welcome to the Programming-in-D-OmegaT wiki!
 ###  下载团队项目 
    点开“项目”菜单，点开“下载团队项目”子菜单，如图，打开后把这个网址ctr+v,放到版本库网址处：https://github.com/DlangRen/Programming-in-D-OmegaT
 ![下载团队项目](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm.png)
+
 点确定
+
 ![下载团队项目2](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm2.png)
+
 确定后
+
 ![下载团队项目3](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm3.png)
+
 再点确定
+
 ![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm4.jpg)
 
 好了，可以展开团队协作了
