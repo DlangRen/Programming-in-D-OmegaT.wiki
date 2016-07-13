@@ -18,4 +18,8 @@ Welcome to the Programming-in-D-OmegaT wiki!
 
 ![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm4.jpg)
 
+每隔3分钟，软件会自动同步。
+
+翻译方法跟本地操作一样，完成翻译后，按ctr+shift+d先输出为已翻译文件，编译人员从target目录下选择文件把文件复制到d.cn文件下即可。
+
 好了，可以展开团队协作了
