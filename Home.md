@@ -22,6 +22,8 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 ![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm4.jpg)
 
+颜色设置请在“选项”→Custom Colours里自己设置一下。
+
 申领的 Ddoc 文件放到source目录下。（每隔3分钟，软件会自动同步。）
 
 翻译方法跟本地操作一样，完成翻译后，按ctr+shift+d先输出为已翻译文件，编译人员从target目录下选择文件把文件复制到d.cn文件下即可。
