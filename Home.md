@@ -32,13 +32,13 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 暂停或想保存时请按“ctr+s” 保存您的项目文件。这时，会出来一个认证窗口，请填上您的github.com的登录名和密码，这样您做的项目就会记在您的名下了。
 
-![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm5.jpg)
+![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm5.png)
 
 ### 本篇翻译完成
 
 若整个文件都译完了，请按 ctr+shift+d 输出为已翻译文件。
 
-![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm6.jpg)
+![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm6.png)
 
 ### 编译或维护人员注意
 
