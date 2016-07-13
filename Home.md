@@ -18,15 +18,33 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 ![下载团队项目3](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm3.png)
 
-再点确定
+### 选择文件开始翻译
+
+翻译方法跟本地操作一样。
 
 ![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm4.jpg)
 
+### 颜色配置
+
 颜色设置请在“选项”→Custom Colours里自己设置一下。
 
-申领的 Ddoc 文件放到source目录下。（每隔3分钟，软件会自动同步。）
+### 翻译暂停
 
-翻译方法跟本地操作一样，完成翻译后，按ctr+shift+d先输出为已翻译文件，编译人员从target目录下选择文件把文件复制到d.cn文件下即可。
+暂停或想保存时请按“ctr+s” 保存您的项目文件。这时，会出来一个认证窗口，请填上您的github.com的登录名和密码，这样您做的项目就会记在您的名下了。
+
+![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm5.jpg)
+
+### 本篇翻译完成
+
+若整个文件都译完了，请按 ctr+shift+d 输出为已翻译文件。
+
+![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm6.jpg)
+
+### 编译或维护人员注意
+
+申领的 Ddoc 文件放到source目录下。（每隔3分钟，软件会自动同步。）
+ 
+编译人员从target目录下选择文件把文件复制到d.cn文件下即可。
 
 好了，可以展开团队协作了
 
