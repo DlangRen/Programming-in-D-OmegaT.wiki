@@ -31,7 +31,7 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 ### 4、保存翻译前用户认证（仅首次使用时）
 
-暂停或想保存时请按“ctr+s” 保存您的项目文件。这时，会出来一个认证窗口，请填上您的github.com的登录名和密码，这样您做的项目就会记在您的名下了。
+暂停或想保存时请按“ctr+s” 保存您的项目文件。这时，会出来一个认证窗口，请填上您的github.com的登录名和密码，这样您做的项目就会记在您的名下了。(如果在再次打开后OmegaT仍要求凭据，则您可以选中强制保存密码为纯文本复选框。)
 
 ![用户认证](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm5.png)
 
