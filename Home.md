@@ -49,10 +49,13 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 ### 7、翻译过程中的个别疑问
 
-翻译过程中想搜索查询时，发现查询结果显示不出文件名，怎么办？在搜索位置处选择“文件”，再点搜索，如图：
+####　①　翻译过程中想搜索查询时，发现查询结果显示不出文件名，怎么办？在搜索位置处选择“文件”，再点搜索，如图：
 
 ![搜索查询](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm12.png)
 
+####　②　能否离线翻译？　可以的，离线情况下，在项目菜单中的　“Open Recent Project”　右侧选需要编辑的项目后，会出现下图的内容，确定就可到达上次编辑的位置。
+
+![离线翻译](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm13.png)
 
 ### 7、翻译完成
 
