@@ -51,7 +51,7 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 ### 7、翻译完成
 
-若整个文件都译完了，请按 ctr+shift+d 输出为已翻译文件。
+若整个文件都译完了，请按 ctr+shift+d 输出为已翻译文件。(也可离线翻译，连线后将自动同步）
 
 ![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm6.png)
 
