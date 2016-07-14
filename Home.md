@@ -47,11 +47,18 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 若对背景等颜色不喜欢，请在“选项”→Custom Colours里自己设置一下。
 
+### 7、翻译过程中的个别疑问
+
+翻译过程中想搜索查询时，发现查询结果显示不出文件名，怎么办？在搜索位置处选择“文件”，再点搜索，如图：
+
+![搜索查询](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm12.png)
+
+
 ### 7、翻译完成
 
 若整个文件都译完了，请按 ctr+shift+d 输出为已翻译文件。(也可离线翻译，连线后将自动同步）
 
-![下载团队项目4](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm6.png)
+![翻译完成](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm6.png)
 
 ### 8、编译或维护人员注意
 
