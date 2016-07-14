@@ -10,9 +10,7 @@ Welcome to the Programming-in-D-OmegaT wiki!
 如图，打开后把这个网址ctr+c，然后ctr+v到版本库网址处：
 
 https://github.com/DlangRen/Programming-in-D-OmegaT
-
-点确定
-
+　
 ![下载团队项目2](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm2.png)
 
 默认点确定后
