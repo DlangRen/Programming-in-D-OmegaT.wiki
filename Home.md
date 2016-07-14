@@ -3,7 +3,7 @@ Welcome to the Programming-in-D-OmegaT wiki!
 请先下载安装[OmegaT](http://www.omegat.org/).完成后，按以下步骤操作：
 
 ### 1、下载团队项目 
-   点开“项目”菜单，点开“下载团队项目”子菜单，
+   点开“项目”菜单，点开“下载团队项目”子菜单（仅首次使用时需要，下次从“Open Recent Project”里选择(右侧)）
 
 ![下载团队项目](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm.png)
 
@@ -15,7 +15,7 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 ![下载团队项目2](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm2.png)
 
-确定后
+默认点确定后
 
 ![下载团队项目3](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm3.png)
 
