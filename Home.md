@@ -63,11 +63,11 @@ https://github.com/DlangRen/Programming-in-D-OmegaT
 
 ![翻译完成](https://github.com/DlangRen/Programming-in-D-OmegaT/blob/master/wiki/pic/tdxm6.png)
 
-### 9、编译或维护人员注意
+### 9、编译或维护
 
 申领的 Ddoc 文件放到source目录下。（每隔3分钟，软件会自动同步。）
  
-编译人员从target目录下选择文件把文件复制到d.cn文件下即可。
+自行在本地按ctr+shift+d 生成已译文档，从target目录下选择文件把文件复制到d.cn文件下，并pr提交。
 
 好了，可以展开团队协作了
 
